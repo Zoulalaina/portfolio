@@ -2,7 +2,7 @@ import React from "react";
 const Footer = () =>{
     return(
         <footer className="text-center">
-            <p>&copy; 2024 Ma page. Tous droits réservés.</p>
+            <p>&copy; 2026 ANDRIANARISOA Zo Lalaina – Data Engineer. Tous droits réservés.</p>
         </footer>
     );
 }

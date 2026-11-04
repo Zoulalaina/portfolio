@@ -23,7 +23,7 @@ import React from "react";
                             </li>
                             <li>
                                 <i className="fas fa-map-market-alt mr-2">
-                                    Antananarivo Antsimondrano 102, Madagascar
+                                    Lot III C 80 Ter Ifarihy, Antananarivo, Madagascar
                                 </i>
                             </li>
                         </ul>
