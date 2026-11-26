@@ -1,7 +1,7 @@
 import './App.css';
 import React, { useEffect, useState } from 'react';
 import { BrowserRouter as Router, Route, Routes, Link, useLocation } from 'react-router-dom';
-import { FaLinkedin, FaGithub, FaEnvelope, FaPhoneAlt, FaMapMarkerAlt, FaDownload, FaBars, FaTimes } from 'react-icons/fa';
+import { FaLinkedin, FaGithub, FaEnvelope, FaPhoneAlt, FaMapMarkerAlt, FaDownload, FaBars, FaTimes, FaExternalLinkAlt } from 'react-icons/fa';
 import Pipeline from './components/Pipeline';
 import Cv from './components/CV';
 import photo from './assets/photo.jpg';
@@ -9,9 +9,11 @@ import logo from './assets/IMG_6101.JPG';
 import cvPdf from './assets/Lalaina.pdf';
 import imgPortail from './assets/accueil.PNG';
 import imgPortfolio from './assets/projet1.PNG';
+import imgLemurfit from './assets/lemurfit.png';
+import imgSosfiara from './assets/sosfiara.png';
 import { profil, experiences, competences, autresOutils, formations, projets } from './data';
 
-const images = { accueil: imgPortail, projet1: imgPortfolio };
+const images = { accueil: imgPortail, projet1: imgPortfolio, lemurfit: imgLemurfit, sosfiara: imgSosfiara };
 const sections = [
   { id: 'experience', label: 'Expérience' },
   { id: 'competences', label: 'Compétences' },
@@ -157,6 +159,11 @@ function Projets() {
               <h3>{p.titre}</h3>
               <p className="muted">{p.description}</p>
               <ul className="tags">{p.techno.map((t) => <li key={t}>{t}</li>)}</ul>
+              {p.lien && (
+                <a href={p.lien} target="_blank" rel="noreferrer" className="projet__lien">
+                  {p.lien.replace(/^https?:\/\//, '')} <FaExternalLinkAlt aria-hidden="true" />
+                </a>
+              )}
             </article>
           ))}
         </div>

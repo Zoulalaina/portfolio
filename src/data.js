@@ -78,6 +78,22 @@ export const formations = [
 
 export const projets = [
   {
+    titre: "LemurFit",
+    description:
+      "SaaS multi-salles de gestion de salles de sport à Madagascar : adhérents, abonnements, paiements en Ariary (espèces, Mobile Money), séances, réservations et entrées. Essai gratuit de 30 jours.",
+    techno: ["React.js", "Vite", "Java Spring Boot", "PostgreSQL", "Docker"],
+    image: "lemurfit",
+    lien: "https://lemurfit.com",
+  },
+  {
+    titre: "SOS Fiara",
+    description:
+      "Application web de pièces détachées auto et de dépannage à Madagascar : l'automobiliste décrit son besoin une fois, les vendeurs et garages du quartier répondent avec prix et délai.",
+    techno: ["React.js", "TypeScript", "Vite", "PWA"],
+    image: "sosfiara",
+    lien: "https://sosfiara.com",
+  },
+  {
     titre: "Portail des universités publiques malgaches",
     description:
       "Portail qui regroupe les informations utiles sur les universités publiques de Madagascar.",
